@@ -4,7 +4,7 @@ Native [Omarchy](https://omarchy.org/) status bar control suite and widget for [
 
 **Omarchy ZapFast** brings the lightweight performance of [ZapFast](https://zapfast.rocks) into the Omarchy desktop shell (Hyprland + Quickshell), inspired by the bar widget pattern of [PrettyZap](https://github.com/prettyletto/prettyzap) but re-engineered from the ground up for ZapFast's native architecture, Hyprland window dispatchers, and Linux D-Bus desktop standards.
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Omarchy Plugin](https://img.shields.io/badge/omarchy-plugin-6366f1.svg)](https://omarchy.org)
 [![ZapFast](https://img.shields.io/badge/ZapFast-native-25D366.svg?logo=whatsapp&logoColor=white)](https://zapfast.rocks)

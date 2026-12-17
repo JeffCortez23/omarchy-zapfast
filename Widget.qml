@@ -1,7 +1,7 @@
 import QtQuick
 import Quickshell
-import qs.Commons as Commons
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // ZapFast native Quattro / Omarchy bar widget.
@@ -10,11 +10,11 @@ BarWidget {
   id: root
   moduleName: "io.github.jeffcortez23.omarchy-zapfast"
   property bool popupOpen: false
-  readonly property color foreground: bar ? bar.foreground : Color.foreground
+  readonly property color foreground: bar ? bar.foreground : Commons.Color.foreground
 
   // Omarchy palette luminance check for light/dark
   readonly property bool isDark: {
-    var surface = bar ? bar.background : Color.background
+    var surface = bar ? bar.background : Commons.Color.background
     var luminance = (0.2126 * surface.r) + (0.7152 * surface.g) + (0.0722 * surface.b)
     return luminance < 0.5
   }
@@ -70,7 +70,7 @@ BarWidget {
   }
   readonly property bool hasUnread: data.unreadCount > 0
   readonly property bool highlightActive: root.badgeMode === "highlight" && root.hasUnread
-  readonly property color alertColor: root.bar ? root.bar.urgent : Color.urgent
+  readonly property color alertColor: root.bar ? root.bar.urgent : Commons.Color.urgent
   readonly property string badgeLabel:
     root.badgeMode === "highlight" ? "Highlight icon"
     : root.badgeMode === "none" ? "None" : "Count"
@@ -110,7 +110,7 @@ BarWidget {
     visible: !root.showBrand
     anchors.centerIn: parent
     text: "󰖣"
-    color: root.highlightActive ? root.alertColor : Color.accent
+    color: root.highlightActive ? root.alertColor : Commons.Color.accent
     opacity: data.running ? 0.16 : 0
     scale: 1.55
     font.family: root.bar ? root.bar.fontFamily : Style.font.family
@@ -123,7 +123,7 @@ BarWidget {
     visible: !root.showBrand
     anchors.centerIn: parent
     text: "󰖣"
-    color: root.highlightActive ? root.alertColor : Color.accent
+    color: root.highlightActive ? root.alertColor : Commons.Color.accent
     opacity: data.running ? 0.28 : 0
     scale: 1.24
     font.family: root.bar ? root.bar.fontFamily : Style.font.family
@@ -137,7 +137,7 @@ BarWidget {
     anchors.centerIn: parent
     text: "󰖣"
     color: root.highlightActive ? root.alertColor
-      : (data.running ? Color.accent : root.foreground)
+      : (data.running ? Commons.Color.accent : root.foreground)
     font.family: root.bar ? root.bar.fontFamily : Style.font.family
     font.pixelSize: Style.bar.iconFont + Style.space(2)
     horizontalAlignment: Text.AlignHCenter

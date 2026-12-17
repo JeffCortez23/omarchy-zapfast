@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.jeffcortez23.omarchy-zapfast",
   "name": "Omarchy ZapFast",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Jeff Cortez",
   "license": "MIT",
   "description": "Native Omarchy status bar widget and control suite for ZapFast WhatsApp client.",

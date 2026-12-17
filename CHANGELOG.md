@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.1] - 2026-12-17
+
+### Fixed
+- **Omarchy 4.5 / 4.6+ (Qt 6.12) Compatibility**:
+  - Qualified all `Color.*` references in `Widget.qml` as `Commons.Color.*` (via `import qs.Commons as Commons`) to prevent shadowing by Qt 6.12's `QtQuick.Color` type.
+
+---
+
 ## [1.0.0] - 2026-10-30
 
 ### Added
